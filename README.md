@@ -232,5 +232,3 @@ docs/                        the images and video in this README
 <div align="center">
 <sub>夏 · natsu — またね。</sub>
 </div>
-#   n a t s u - l i n e  
- 
